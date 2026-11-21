@@ -1,3 +1,5 @@
+mod sum_of_compatible;
+mod distr_money;
 mod min_dist_btwn_bst;
 mod unvivalued_tree;
 mod closest_to_zero;
