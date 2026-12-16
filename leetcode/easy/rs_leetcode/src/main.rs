@@ -1,3 +1,4 @@
+mod merge_strings;
 mod  min_value_to_get_sum;
 mod sum_of_compatible;
 mod distr_money;
