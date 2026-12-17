@@ -1,3 +1,6 @@
+mod roate_array;
+mod first_element_with_uniqef;
+mod lru_cache;
 mod min_sum_mountain_triplets;
 mod min_garbage_collector;
 mod min_pos_or;
