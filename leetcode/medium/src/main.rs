@@ -1,3 +1,4 @@
+mod append_to_match;
 mod roate_array;
 mod first_element_with_uniqef;
 mod lru_cache;
