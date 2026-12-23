@@ -1,3 +1,4 @@
+mod fiz_buzz;
 mod max_xor_pair;
 mod check_if_n_is_double;
 mod merge_strings;
