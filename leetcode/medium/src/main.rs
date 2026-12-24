@@ -1,3 +1,4 @@
+mod min_suffix_flips;
 mod non_overlapping_intervals;
 mod max_y_sum;
 mod succesful_pairs;
