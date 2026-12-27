@@ -1,3 +1,4 @@
+mod common_elements;
 mod max_cons_ones;
 mod fiz_buzz;
 mod max_xor_pair;
